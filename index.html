@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | WDV 221</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #0b1020;
+        --card: rgba(255, 255, 255, 0.08);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.72);
+        --border: rgba(255, 255, 255, 0.14);
+        --link: #a8c7ff;
+        --linkHover: #d6e4ff;
+        --shadow: rgba(0, 0, 0, 0.25);
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f7f8fb;
+          --card: rgba(0, 0, 0, 0.035);
+          --text: rgba(0, 0, 0, 0.9);
+          --muted: rgba(0, 0, 0, 0.65);
+          --border: rgba(0, 0, 0, 0.12);
+          --link: #1e4fd6;
+          --linkHover: #163aa0;
+          --shadow: rgba(0, 0, 0, 0.08);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        background: radial-gradient(1200px 600px at 10% 10%, rgba(168, 199, 255, 0.25), transparent 60%),
+          radial-gradient(900px 500px at 90% 20%, rgba(255, 178, 214, 0.18), transparent 55%),
+          var(--bg);
+        color: var(--text);
+      }
+
+      main {
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 40px 18px;
+      }
+
+      .card {
+        width: min(860px, 100%);
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        box-shadow: 0 16px 60px var(--shadow);
+        padding: 28px;
+        backdrop-filter: blur(10px);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+        letter-spacing: -0.02em;
+      }
+
+      p {
+        margin: 0;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      .cta {
+        margin-top: 18px;
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--linkHover);
+        text-decoration: underline;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .meta {
+        margin-top: 14px;
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="card" aria-label="Course landing page">
+        <h1>WDV221 — Intro JavaScript</h1>
+        <p>
+          This is the entry page for my course work. All graded assignments for WDV221 are linked from my WDV221
+          homework page.
+        </p>
+        <div class="cta">
+          <a class="button" href="wdv221/wdv221Homework.html">Go to WDV221 Homework Page</a>
+        </div>
+        <p class="meta">
+          Link target: <a href="wdv221/wdv221Homework.html">/wdv221/wdv221Homework.html</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
